@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-bcd a 7 segmentos, this project is a design of 4-bit binary number with inputs in the i1-i4 de 8 outputs in the 01-07 pins.
+bcd a 7 segmentos, this project is a design of 4-bit binary number with inputs in the i1-i4, 8 outputs in the 01-07 pins.
 
 ## How to test
 
-bcd a 7 segmentos
+A truth table is used to confirm the outputs of 0-9.
 
 ## External hardware
 
-bcd a 7 segmentos
+It can be used with a speaker.
